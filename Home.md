@@ -1,1 +1,1 @@
-[joystick 1 pcs](http://www.energiazero.org/arduino_sensori/joystick_module.pdf)
+[joystick 1 pcs Datasheet](http://www.energiazero.org/arduino_sensori/joystick_module.pdf)
