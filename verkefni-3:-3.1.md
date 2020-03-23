@@ -5,7 +5,7 @@
 RS-pinninn lætur örstýringuna segja LCD-skjánum hvort hann vilji sýna gagnamögn og hvort hann sé stjórnbæti eins og breyta stöðu bendilins.
 
 3.
-
+ef þið teyngjum hann i jörð þá virkar hann stundum og stundum ekki.
 
 
 4.
