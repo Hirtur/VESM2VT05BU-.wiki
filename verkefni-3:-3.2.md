@@ -1,4 +1,5 @@
 1:
+
 1.
 dc motore þeir spina eins lengi og það er rafmagn i gangi og þeir sveiflast ekki i serstaka stóðu.
 en stepper motorar eru notaðir til að vera nákvæmir og hraðir og þeir geta hreyft sig i 360 gráður.
@@ -25,8 +26,7 @@ npn kveikist á sér þegar það er rafmagn i baseið  en pnp kveikir á sér e
 
 3:
 
-1.
-Ástæðan fyrir því að nota þessa pinna er að þeir eru pwm pinnar . Snúningur DC mótor er stjórnað með því að senda hátt eða lágt á mótor stjórnandi. Fyrir DC mótor rás 1, hátt í IN1 og lágt í IN2 mun færa mótorinn í eina átt og lágt í IN1 og hátt í IN2 mun færa hann í aðra átt.
+1.Ástæðan fyrir því að nota þessa pinna er að þeir eru pwm pinnar . Snúningur DC mótor er stjórnað með því að senda hátt eða lágt á mótor stjórnandi. Fyrir DC mótor rás 1, hátt í IN1 og lágt í IN2 mun færa mótorinn í eina átt og lágt í IN1 og hátt í IN2 mun færa hann í aðra átt.
 
 2.því ef við teyngjum þetta beynd i arduinoin þá mun dc motorin eða arduinoin off hitna og motorin eða arduiniin gætti eyðilagst.
 
