@@ -7,3 +7,6 @@ server motor hafa takmarkaðan snúning og er hægt að beyna þeim til að fara
 en Dc motor snýs frjálst lega og hugsar ekki um nákvæmi.
 
 3.
+með því að breyta vironum i minus og plús og öfugt.
+
+4.
