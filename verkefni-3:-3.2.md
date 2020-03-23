@@ -17,4 +17,4 @@ npn kveikist á sér þegar það er rafmagn i baseið  en pnp kveikir á sér e
 
 
 
-[tinkercad ] (https://www.tinkercad.com/things/6sQWtUtIFQf-fantastic-fyyran/editel)
+[tinkercad](https://www.tinkercad.com/things/6sQWtUtIFQf-fantastic-fyyran/editel)
