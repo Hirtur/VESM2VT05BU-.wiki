@@ -26,7 +26,8 @@ npn kveikist á sér þegar það er rafmagn i baseið  en pnp kveikir á sér e
 
 3:
 
-1.Ástæðan fyrir því að nota þessa pinna er að þeir eru pwm pinnar . Snúningur DC mótor er stjórnað með því að senda hátt eða lágt á mótor stjórnandi. Fyrir DC mótor rás 1, hátt í IN1 og lágt í IN2 mun færa mótorinn í eina átt og lágt í IN1 og hátt í IN2 mun færa hann í aðra átt.
+1.
+Ástæðan fyrir því að nota þessa pinna er að þeir eru pwm pinnar . Snúningur DC mótor er stjórnað með því að senda hátt eða lágt á mótor stjórnandi. Fyrir DC mótor rás 1, hátt í IN1 og lágt í IN2 mun færa mótorinn í eina átt og lágt í IN1 og hátt í IN2 mun færa hann í aðra átt.
 
 2.því ef við teyngjum þetta beynd i arduinoin þá mun dc motorin eða arduinoin off hitna og motorin eða arduiniin gætti eyðilagst.
 
@@ -35,3 +36,6 @@ npn kveikist á sér þegar það er rafmagn i baseið  en pnp kveikir á sér e
 
 
 [arduino kóði *dc motore](https://github.com/Hirtur/VESM2VT05BU-/blob/master/ko%C3%B0i%20verkefni%203:%203.2)
+
+4:
+[mynd af dc motor breadboard](https://nam.inna.is/api/Attachment/DownloadAttachment/2126569/3?student=1)
