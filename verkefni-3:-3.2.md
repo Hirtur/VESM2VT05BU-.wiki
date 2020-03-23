@@ -10,3 +10,7 @@ en Dc motor snýs frjálst lega og hugsar ekki um nákvæmi.
 með því að breyta vironum i minus og plús og öfugt.
 
 4.
+Varmaorka er dæmi um hreyfiorku, þar sem hún er vegna hreyfingar agna, þar sem hreyfing er lykillinn. Varmaorka skilar sér í hlut eða kerfi með hitastig sem hægt er að mæla. Thermal orka er hægt að flytja frá einum hlut eða kerfi til annars í formi hita 
+
+5.
+npn kveikist á sér þegar það er rafmagn i baseið  en pnp kveikir á sér ef það er ekkert rafmagn i baseinu.
