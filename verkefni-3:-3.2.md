@@ -14,3 +14,7 @@ Varmaorka er dæmi um hreyfiorku, þar sem hún er vegna hreyfingar agna, þar s
 
 5.
 npn kveikist á sér þegar það er rafmagn i baseið  en pnp kveikir á sér ef það er ekkert rafmagn i baseinu.
+
+
+
+[tinkercad ] (https://www.tinkercad.com/things/6sQWtUtIFQf-fantastic-fyyran/editel)
