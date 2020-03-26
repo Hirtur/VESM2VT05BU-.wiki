@@ -51,3 +51,15 @@ void setMotor(int speed, boolean reverse)
   digitalWrite(in1Pin, ! reverse);
   digitalWrite(in2Pin, reverse);
 }
+
+
+2.1
+
+1.
+Pinnar 8 og 16 eru í raun Vcc2 og Vcc1, tvö mismunandi spennuspenna á flísinni, ekki eitt framboð á hvern mótor. Vcc1 valdir inntakslöggjöf beggja para ökumanna á flísinni og Vcc2 knýr framleiðslustig beggja para ökumanna. Hvorugt sett af útgangi mótoranna mun virka nema bæði birgðir séu til staðar.
+
+Aðskildir framboðspinnar fyrir rökfræði og úttaksstig flísar láta rökfræðihluta flísar keyra á lægri spennu en mótor drif stigi og draga úr orkunotkun. Aðskildir pinnar hjálpa einnig til við að halda hávaða frá háum straumafgangi frá því að tengjast inntakslogíkinni. Venjulega er Vcc1 (pinna 16) tengdur við 5 volta aflgjafa en Vcc2 (vélaraflsspennan) er tengdur við 12, 18 eða 24 volta aflgjafa, samsvarandi við mat á mótorunum sem ekið er.
+
+Allir fjórir jörðupinnarnir ættu að vera tengdir saman og við jörðuhliðina (-) á báðum aflgjöfunum. Þú ættir einnig að setja framhjáþétti frá hverjum framboðsstöngunum (8 og 16) til jarðar til að draga úr hávaða sem geta komið öðrum hringrásum í uppnám og gefið frá sér EMI.
+
+Ofangreind atriði benda á mikilvægi þess að lesa gagnablöð framleiðenda vandlega þegar þeir velja íhluti til að nota í hönnun.
