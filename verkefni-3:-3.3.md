@@ -13,6 +13,7 @@ Helsti munurinn á L293 og L293D er , D í L293D gefur til kynna innvortan díó
 3.
 
 kóði
+
 #setta hvaða pinni er hvað
 int enablePin = 11;
 int in1Pin = 10;
