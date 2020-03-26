@@ -1,7 +1,7 @@
 1:
 
 1.
-
+[tinkercad](https://www.tinkercad.com/things/khTGAgcutig-tremendous-gogo-fyyran/editel)
 2:
 
 1.
@@ -63,3 +63,16 @@ Aðskildir framboðspinnar fyrir rökfræði og úttaksstig flísar láta rökfr
 Allir fjórir jörðupinnarnir ættu að vera tengdir saman og við jörðuhliðina (-) á báðum aflgjöfunum. Þú ættir einnig að setja framhjáþétti frá hverjum framboðsstöngunum (8 og 16) til jarðar til að draga úr hávaða sem geta komið öðrum hringrásum í uppnám og gefið frá sér EMI.
 
 Ofangreind atriði benda á mikilvægi þess að lesa gagnablöð framleiðenda vandlega þegar þeir velja íhluti til að nota í hönnun.
+
+
+
+3:
+
+1.
+ þu getur notað Brushed DC Motor til að bua til vibrating toothbrush.
+
+2.
+Brushless DC motor er góðir í að nota í manufacturing vegna mikils aflþéttleika, góðra snúningshraðareinkenna, mikillar afkasta, breitt hraðasviðs og lítið viðhalds
+
+3.
+þu getur notað stepper motora til að bua til tanhjól þvi stepper motor getur hreyft sig i 360 gráður með nákvæmum hreyfingum og getur still hvað hrat þu vilt hvað hann fér
