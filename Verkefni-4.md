@@ -19,3 +19,10 @@
 
 1.
 
+2.
+
+3.
+
+a.
+Ég held að þessi tala er addresið á slaveinum eða "portið" á slaveinum til þess að transmissiona til hans frá master.
+
