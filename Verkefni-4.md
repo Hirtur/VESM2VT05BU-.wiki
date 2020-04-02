@@ -13,3 +13,9 @@
 2.
 
 [verkefni 2 tinkercad,veit samt ekki hvað ein hlutur var i verkefninu](https://www.tinkercad.com/things/5i7wEWXYE7D-glorious-amberis-lappi/editel)
+
+
+3.
+
+1.
+
