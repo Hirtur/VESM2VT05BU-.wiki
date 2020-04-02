@@ -20,6 +20,7 @@
 1:
 
 2:
+SDA eða Serial Data ,Línan fyrir Master og Slave til að senda og taka á móti gögnum. SCL eða Serial Clock - Línan sem ber klukku merkið. I2C er serial communication protocol, þannig að gögn eru flutt smám saman eftir einum vír.
 
 3:
 
