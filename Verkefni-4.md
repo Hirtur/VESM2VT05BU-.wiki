@@ -4,4 +4,8 @@
 
 [koði 1 í video](https://github.com/Hirtur/VESM2VT05BU-/blob/master/k%C3%B3%C3%B0i%201%20fyrir%20video)
 
+
 [hitt tinko video dæmi](https://www.tinkercad.com/things/cdL2oZK0GNb-copy-of-stunning-habbi/editel)
+
+
+[kóði 2 i video][https://github.com/Hirtur/VESM2VT05BU-/blob/master/k%C3%B3%C3%B0i%202%20%C3%AD%20video]
