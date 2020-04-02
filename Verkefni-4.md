@@ -9,3 +9,7 @@
 
 
 [kóði 2 i video](https://github.com/Hirtur/VESM2VT05BU-/blob/master/k%C3%B3%C3%B0i%202%20%C3%AD%20video)
+
+2.
+
+[verkefni 2 tinkercad,veit samt ekki hvað ein hlutur var i verkefninu](https://www.tinkercad.com/things/5i7wEWXYE7D-glorious-amberis-lappi/editel)
