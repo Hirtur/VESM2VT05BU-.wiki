@@ -15,14 +15,14 @@
 [verkefni 2 tinkercad,veit samt ekki hvað ein hlutur var i verkefninu](https://www.tinkercad.com/things/5i7wEWXYE7D-glorious-amberis-lappi/editel)
 
 
-3.
+3,
 
-1.
+1:
 
-2.
+2:
 
-3.
+3:
 
-a.
+a:
 Ég held að þessi tala er addresið á slaveinum eða "portið" á slaveinum til þess að transmissiona til hans frá master.
 
